@@ -13,3 +13,12 @@ Idag har jag arbetat mycket med att få till min mappstruktur. Gjorde först det
 Problem: Jag visste inte hur mapstrukturen skulle se ut. Men när jag började med vue ui blev det bättre, visste dock fortfarande inte vilka inställningar jag skulle välja, så det tog ett litet tag att ta reda på. Jag visste inte hur jag skulle strukturera min databas och vilka tables det skulle innehålla.
 
 Nästa lektion: Gör klart den grundläggande strukturen på index-sidan. Och antingen Börja designa den lite bättre, hitta ett api för mina produkter eller skriva lite js för funktionalitet.
+
+2019-04-08
+Vad har jag gjort idag:
+Jag har fortsatt göra scss för att göra klart designen på indexsidan. Jag fixade även så jag kan använda github. Och installerade rout grej till sidan
+
+Problem: Jag slutade förrav lektionen med att skriva kod som inte skulle vara på index-sidan så det fick jag sedan ta bort. Sedan hade jag problem med att sidan skulle passa till 100vw men det löste sig. Hade en hel del scss problem men inga som tog allt för lång tid.
+
+Nästa lektion:
+Göra klart indexsidan med alla grundläggande objekt. Lägg till olika routes.

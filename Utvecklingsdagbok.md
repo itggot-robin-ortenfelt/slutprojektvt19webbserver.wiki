@@ -22,3 +22,21 @@ Problem: Jag slutade förrav lektionen med att skriva kod som inte skulle vara p
 
 Nästa lektion:
 Göra klart indexsidan med alla grundläggande objekt. Lägg till olika routes.
+
+2019-04-24:
+Vad har jag gjort idag:
+Jag fixade länken mellan frontend och backend, genom att använda mig utav routfunktionen inom Vue. Jag byggde även en layoutsida. Gjorde även så att jag kunde printa ut information som var lagrad på databasen genom javascript. Byggde upp en simpel version av sidan för en av mina klädkategorier.
+
+Problem: Fick väldigt många errors under denna komplexa del av projektet. Var tvungen att enabla cross origin vilket tog ett bra tag att förstå hur man skulle göra, men det löste sig. Jag har ännu inte kommit på hur man ska loopa ut bilder eller hur bilder ska lagras i databasen på bästa sättet. Visste inte hur jag skulle köra min getClothing funktion när jag gick in på sidan.
+
+Nästa lektion:
+Fixa så jag kan loopa ut bilder. Css:a min första sida. 
+ 
+2019-04-25:
+Vad Har Jag gjort: 
+Försökte loopa ut bilder men kunde inte då jag fortfarande inte visste hur jag skulle lagra dem. Jag lade in bakgrundsbilder på min index sida samt tog bort de olika färgerna för att göra den mer som slutresultatet. Jobbde mycket med scss för att fixa en kategorisection på min sida. Hjälpte en kompis med att komma ikapp i projektet.
+
+Problem: visste inte hur jag skuklle loopa ut bilder men ska få en more extensiv kurs av käraste advid i hur man gör. 
+
+Nästa lektion: 
+Snella lyckas loopa ut bilder och annan information på mina olika sidor samt lägga till alla nödvändiga tables i min databas 

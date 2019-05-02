@@ -40,3 +40,13 @@ Problem: visste inte hur jag skuklle loopa ut bilder men ska få en more extensi
 
 Nästa lektion: 
 Snella lyckas loopa ut bilder och annan information på mina olika sidor samt lägga till alla nödvändiga tables i min databas 
+
+2019-05-02:
+Vad Har jag gjort Idag:
+Idag spenderade jag hela lektionen med att försöka fixa ett regestrerings samt inloggningssystem. Jag jobbade både med att fixa css och javafunktioner så att sidan skulle se någorlunda ut och att den skulle vara lätt hittad. 
+
+Problem:
+Visste inte hur jag skulle göra ett inlogg system. Jag visste inte hur formulären skulle se ut. Visste inte hur jag skulle få fram dem genom ett klick. Visste inte hur koden skulle se ut i Rb. Visste inte hur jag skulle få över vue variablerna till rb. Visste inte 
+
+Nästa Gång:
+Skapa ett fungerande registrerings sak samt ett inloggsystem. Främst backend så att inputen fungerar och vilkoren stämmer så att man blir inloggad och så att det händer något om man inte blir inloggad. Sedan när det förhoppningsvis blir klart ska jag fixa lite frontend så att det är en mer logisk väg till formuläret samt att själva formuläret ser mer respektablet ut. Sedan är det även viktigt att fixa så att sidorna faktiskt baserar deras åtkomstlighet på om du har lyckats logga in eller inte.

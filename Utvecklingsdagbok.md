@@ -50,3 +50,12 @@ Visste inte hur jag skulle göra ett inlogg system. Jag visste inte hur formulä
 
 Nästa Gång:
 Skapa ett fungerande registrerings sak samt ett inloggsystem. Främst backend så att inputen fungerar och vilkoren stämmer så att man blir inloggad och så att det händer något om man inte blir inloggad. Sedan när det förhoppningsvis blir klart ska jag fixa lite frontend så att det är en mer logisk väg till formuläret samt att själva formuläret ser mer respektablet ut. Sedan är det även viktigt att fixa så att sidorna faktiskt baserar deras åtkomstlighet på om du har lyckats logga in eller inte.
+
+2019-05-09
+Vad har jag gjort idag:
+jag har laddat ner dokumentations program 
+
+Problem: Jag lyckades inte ladda ner git av någon anledning, vet fortfarande inte varför. Jag la min 'Gemfile' i fel ställe i mitt dokument så inget funkade. Jag visste inte att man skulle lägga in några rader kod i 'Gemfile' så inget funkade. Jag visste inte att jag var tvungen att öppna kommandotolken i administrationsläge så inget funkade. Jag lyckades inte ladda ner bundler för jag visste inte hur man gjorde. Jag visste inte hur man skulle länka till model.rb för jag visste inte den korrekta routern. Jag visste inte att jag var tvungen att vara i ett specifikt directory så inget funkade. Jag visste inte exakt hur jag skulle dokumentera, vet inte om det är rätt. David löste allt dock.
+
+Nästa lektion:
+Gör ett fungerande inlogg och registreringssystem
